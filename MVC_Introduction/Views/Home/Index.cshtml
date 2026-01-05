@@ -1,0 +1,17 @@
+﻿<!-- Razor View Engine-->
+
+@model List<string> 
+
+<h1> anasayfa cshtml </h1>
+
+<ul>
+    @foreach(var item in Model)
+    {
+        <li>
+            @item
+        </li>
+    }
+
+</ul>
+
+
